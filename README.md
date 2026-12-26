@@ -19,7 +19,7 @@ An open-source CPU/CUDA/HIP operator library for detecting unintended voxel inte
 
 Each run used 100,000 synthetic targets across 131 exposures; both execution paths matched 608 expected ghosts. Measurements cover the detector call, not the complete projection pipeline or physical display frame rate. Compare each backend with its own baseline.
 
-[Run the CPU demo](https://github.com/zihanxu330/vpo-ops#try-it-on-a-cpu) · [Raw HIP timings](https://github.com/zihanxu330/vpo-ops/blob/26458e02b90344e15406479e9e9f8c1e465058dc/docs/hip-gfx1100.json) · [Raw CUDA timings](https://github.com/zihanxu330/vpo-ops/blob/26458e02b90344e15406479e9e9f8c1e465058dc/docs/cuda-sm89.json)
+[Validated snapshot](https://github.com/zihanxu330/vpo-ops/tree/rocm-validation-2026-12-26) · [Run the CPU demo](https://github.com/zihanxu330/vpo-ops/tree/rocm-validation-2026-12-26#try-it-on-a-cpu) · [Raw HIP timings](https://github.com/zihanxu330/vpo-ops/blob/26458e02b90344e15406479e9e9f8c1e465058dc/docs/hip-gfx1100.json) · [Raw CUDA timings](https://github.com/zihanxu330/vpo-ops/blob/26458e02b90344e15406479e9e9f8c1e465058dc/docs/cuda-sm89.json)
 
 ## Other projects
 
