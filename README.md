@@ -14,10 +14,10 @@ An open-source CPU/CUDA/HIP operator library for detecting unintended voxel inte
 
 | Validated backend | Median latency: 131 calls → 1 batch | Same-device speedup |
 | --- | ---: | ---: |
-| [AMD Radeon · HIP · Linux](https://github.com/zihanxu330/vpo-ops/blob/26458e02b90344e15406479e9e9f8c1e465058dc/docs/radeon.md) | 21.445 → 4.490 ms | **4.78×** |
+| [AMD Radeon Cloud (gfx1100) · HIP (experimental) · Linux](https://github.com/zihanxu330/vpo-ops/blob/26458e02b90344e15406479e9e9f8c1e465058dc/docs/radeon.md) | 21.445 → 4.490 ms | **4.78×** |
 | [NVIDIA RTX 4060 Laptop · CUDA · Windows](https://github.com/zihanxu330/vpo-ops/blob/26458e02b90344e15406479e9e9f8c1e465058dc/docs/validation.md) | 21.031 → 7.399 ms | **2.84×** |
 
-Each run used 100,000 synthetic targets across 131 exposures; both execution paths matched 608 expected ghosts. Measurements cover the detector call, not the complete projection pipeline or physical display frame rate. Compare each backend with its own baseline.
+Each reported run used 100,000 synthetic targets across 131 exposures, with 101 timed samples per path. Both execution paths matched all 608 expected ghosts in their correct exposures. Measurements cover the detector call, not the complete projection pipeline or physical display frame rate. Compare each backend with its own baseline.
 
 [Validated snapshot](https://github.com/zihanxu330/vpo-ops/tree/rocm-validation-2026-12-26) · [Run the CPU demo](https://github.com/zihanxu330/vpo-ops/tree/rocm-validation-2026-12-26#try-it-on-a-cpu) · [Raw HIP timings](https://github.com/zihanxu330/vpo-ops/blob/26458e02b90344e15406479e9e9f8c1e465058dc/docs/hip-gfx1100.json) · [Raw CUDA timings](https://github.com/zihanxu330/vpo-ops/blob/26458e02b90344e15406479e9e9f8c1e465058dc/docs/cuda-sm89.json)
 
